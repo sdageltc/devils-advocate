@@ -1,32 +1,30 @@
-# Devil's Advocate (`SKILL.md`)
+# Devil's Advocate
 
-**A brutal perspective agent.**
+A brutal perspective agent skill (`SKILL.md`).
 
-## Why This Exists
+## Background
 
-After running plenty of multi-perspective and landscape-style skills — councils, adversarial audit trials, structured debates — a quieter gap kept showing up. Almost every AI workflow is biased toward agreeing with the plan, adding another layer, improving, or scaling.
+I built this after using multi-perspective skills like council and adversarial audit trials. Most AI workflows push you to agree with the current plan, add features, and scale. After running those setups for a while, I saw a different gap: the benefit of **not building things at all**, recognizing what already worked in previous iterations, and noticing the unique ideas that show up once you step away from the plan.
 
-The real blind spot wasn't how to build faster. It was the value of **not building at all**: seeing the actual strengths of previous iterations before tearing them up, and catching the unique ideas that only surface when you refuse to go along with the plan.
+Devil's Advocate keeps you from improving or scaling just for the sake of it, so changes happen when they actually have an impact.
 
-Devil's Advocate exists so you don't improve or scale just for the sake of motion — only when a change genuinely has impact.
+## How It Works
 
-## What It Does
-
-1. **Steel-Man the Real Goal First** — Restates what you are actually trying to achieve and names the 1–3 assumptions the plan depends on.
-2. **Defend What Already Works & Question Building at All** — Protects the strengths of previous iterations, tests the case for *not* building the proposed change, and surfaces ideas that only appear when you drop the current plan.
-3. **Stay Brutally Honest, Never Performative** — Pushes back hard on real gaps, hidden guesses, and silent failure modes tied directly to specific claims. If the logic genuinely holds up, says **"No major gap found"** and stops.
-4. **Leave Only What Has Impact** — Closes with the single biggest gap, the cheapest test against reality, and one concrete move (harden it, simplify it, or don't build it).
+1. **Restate the real goal.** Name what you are trying to achieve and list the 1 to 3 assumptions the plan actually depends on.
+2. **Defend what already works and question building at all.** Check what previous iterations already do well, test the case for keeping things as they are, and look for simpler ideas that appear if you drop the current plan.
+3. **Call out real gaps only.** Tie every critique to a specific claim in your reasoning. If the plan holds up, say **"No major gap found"** and stop.
+4. **End with a clear next move.** Name the biggest gap, the cheapest way to test it, and whether to adjust the plan, keep the previous version, or drop it.
 
 ## Install
 
-Works with Antigravity, OpenCode, Claude Code, Codex CLI, Cursor, and any Agent Skills-compatible harness:
+Works with Antigravity, OpenCode, Claude Code, Codex CLI, Cursor, and other Agent Skills harnesses:
 
 ```bash
 npx skills add sdageltc/devils-advocate
 ```
 
-Or copy [`SKILL.md`](./SKILL.md) into `.agents/skills/devils-advocate/SKILL.md` (or paste it straight into ChatGPT, Claude, or Gemini as a project instruction).
+You can also copy [`SKILL.md`](./SKILL.md) into `.agents/skills/devils-advocate/SKILL.md`, or paste it directly into ChatGPT, Claude, or Gemini as a project instruction.
 
 ## License
 
-MIT — use, fork, and share freely.
+MIT
